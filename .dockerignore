@@ -1,0 +1,12 @@
+.git
+.gitignore
+.DS_Store
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+files
+README.md
+test1.jpg
+test2.jpg
