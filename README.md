@@ -26,3 +26,6 @@ python evaluate.py
 ```bash
 python test.py
 ```
+
+## המלצה ל-Deploy (חיסכון ב-RAM)
+בפריסה לשרתים עם מגבלת זיכרון או תמחור לפי צריכת RAM (כגון **Railway**), מומלץ **לא** להריץ את חבילת `tensorflow` המלאה (`~500MB RAM`), אלא להמיר את `handwritten.model` לפורמט **TFLite** ולהשתמש ב-`tflite-runtime` (`~60MB RAM`), ובנוסף להפעיל **App Sleeping / Serverless** בהגדרות השירות.
